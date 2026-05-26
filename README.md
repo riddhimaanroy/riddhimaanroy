@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Riddhimaan 👋
 
-<!--
-**riddhimaanroy/riddhimaanroy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Data Scientist | Solo Founder at [The Roy Lab](https://theroylab.com)
 
-Here are some ideas to get you started:
+#### What I'm building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🦷 **[Reviz](https://reviz.theroylab.com)** — AI-powered ADC exam prep for overseas dentists. Clinical vignettes from Therapeutic Guidelines, adaptive mastery tracking across 850+ knowledge units.
+
+🥗 **[NutriPing](https://nutriping.theroylab.com)** — WhatsApp-native AI nutrition coach for Indian users.
+
+#### Links
+- 🌐 [theroylab.com](https://theroylab.com)
+- 🦷 [reviz.theroylab.com](https://reviz.theroylab.com)
