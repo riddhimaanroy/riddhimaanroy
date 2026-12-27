@@ -10,4 +10,4 @@ Senior Data Scientist | Solo Founder at [The Roy Lab](https://theroylab.com)
 
 #### Links
 - 🌐 [theroylab.com](https://theroylab.com)
-- 🦷 [reviz.theroylab.com](https://reviz.theroylab.com)
+- 🦷 [reviz.theroylab.com](https://reviz.in/)
